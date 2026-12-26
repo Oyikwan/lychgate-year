@@ -641,13 +641,13 @@
   "title": "Lychgate Combat",
   "note": "The combat demo.",
   "file": "Lychgate-Combat.apk",
-  "size": 4593744,
-  "sha256": "0e7d3fd83ffd1e295894147a293debb51ed5d2c2ac9789d995ae4cbf26368e9c",
-  "built": "26 December 2026, 08:14 UTC",
+  "size": 4597840,
+  "sha256": "7ee5cab1c810cf93cb675531637b01cc994fbe1a1c37ec887b18b07dba28310e",
+  "built": "26 December 2026, 11:38 UTC",
   "parts": [
    {
-    "f": "0e7d3fd83ffd1e29.bin",
-    "n": 4593744
+    "f": "7ee5cab1c810cf93.bin",
+    "n": 4597840
    }
   ]
  }
