@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Lychgate phone apps</title>
+<style>body{margin:0;background:#040405;color:#eee6d6;font:18px/1.5 Georgia,serif}main{max-width:34rem;margin:auto;padding:28px 22px}h1{font-size:1.7em;margin:0 0 .6em}h2{font-size:1.2em;margin:1.6em 0 .2em}p{margin:.3em 0}.sm{color:#b9b1a2;font-size:.88em}button,a.b{display:block;box-sizing:border-box;width:100%;min-height:52px;margin:.6em 0;padding:.7em;border:0;background:#eee6d6;color:#0a0a0b;font:600 1em Georgia,serif;text-align:center;text-decoration:none}button:disabled{background:#4a463e;color:#eee6d6}:focus-visible{outline:3px solid #c9a24b;outline-offset:3px}</style></head>
+<body><main><h1>Lychgate phone apps</h1><p>For Android. Press a button, keep this page open until it is done, then open the downloaded file and tap Install. To update, do the same again: your saves stay.</p><div id="l" aria-live="polite">Loading…</div></main>
+<script>
+const L=document.getElementById('l'),mb=n=>(n/1e6).toFixed(n<1e7?1:0)+' MB';
+fetch('apps.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(all=>{L.textContent='';for(const a of all){
+  const h=document.createElement('h2'),p=document.createElement('p'),b=document.createElement('button');h.textContent=a.title;p.className='sm';p.textContent=`${a.note} ${mb(a.size)}, built ${a.built}.`;b.textContent='Download';L.append(h,p,b);
+  b.onclick=async()=>{b.disabled=true;try{const got=[];let n=0;
+    for(const q of a.parts){const r=await fetch(q.f);if(!r.ok)throw 0;const rd=r.body.getReader(),bits=[];let m=0;for(;;){const {done,value}=await rd.read();if(done)break;bits.push(value);m+=value.length;n+=value.length;b.textContent=`Downloading ${Math.floor(100*n/a.size)}%`}if(m!==q.n)throw 0;got.push(new Blob(bits))}
+    const s=document.createElement('a');s.className='b';s.download=a.file;s.href=URL.createObjectURL(new Blob(got,{type:'application/vnd.android.package-archive'}));s.textContent='Save the file';b.replaceWith(s);s.click();
+    p.textContent='Done. Open it from your downloads. If nothing was saved, press the button.'}
+  catch(e){b.disabled=false;b.textContent='It stopped. Try again'}}}}).catch(()=>L.textContent='The list did not load. Check your connection and open the page again.');
+</script></body></html>
