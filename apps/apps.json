@@ -3,9 +3,9 @@
   "title": "The Lychgate Year",
   "note": "The whole game with its music.",
   "file": "Lychgate-Year.apk",
-  "size": 230467997,
-  "sha256": "15de0752defeee19e643d24c7b04c0328523b988428ae24c5bedf2a6d7ee0217",
-  "built": "26 December 2026, 11:54 UTC",
+  "size": 230738474,
+  "sha256": "819ea576546e94bc0b08b95b2f1a8eed72d4f64512dd032f06d05af52210ced4",
+  "built": "26 December 2026, 15:04 UTC",
   "parts": [
    {
     "f": "ec41f9e43e84cda8.bin",
@@ -632,8 +632,8 @@
     "n": 1291464
    },
    {
-    "f": "44aab6c4a0f48a9a.bin",
-    "n": 29127776
+    "f": "10f1d22a350b5c29.bin",
+    "n": 29398253
    }
   ]
  },
@@ -641,13 +641,93 @@
   "title": "Lychgate Combat",
   "note": "The combat demo.",
   "file": "Lychgate-Combat.apk",
-  "size": 4597840,
-  "sha256": "3ac4a820f4c7c181af0c332d2d566f1625b513df37754b5df0d79a913b5dae66",
-  "built": "26 December 2026, 11:49 UTC",
+  "size": 32096258,
+  "sha256": "8a1e1ef75cd90ae55b9422d3a77f9ebadda90ebf128485e9fa054dfb740b8ae7",
+  "built": "26 December 2026, 15:03 UTC",
   "parts": [
    {
-    "f": "3ac4a820f4c7c181.bin",
-    "n": 4597840
+    "f": "3a5a10b67ecb28cc.bin",
+    "n": 1220635
+   },
+   {
+    "f": "03abed81dd67c13a.bin",
+    "n": 1351499
+   },
+   {
+    "f": "f33c3d00d99ec478.bin",
+    "n": 1151359
+   },
+   {
+    "f": "9806e3fb22d72aac.bin",
+    "n": 1618333
+   },
+   {
+    "f": "2ea2fde1a89c2190.bin",
+    "n": 1101979
+   },
+   {
+    "f": "55c8bce96e25e0a8.bin",
+    "n": 1449394
+   },
+   {
+    "f": "a94edc65d47d2458.bin",
+    "n": 1164442
+   },
+   {
+    "f": "139fc50b0d6805fe.bin",
+    "n": 1277151
+   },
+   {
+    "f": "15a011f8c204a2e9.bin",
+    "n": 1534136
+   },
+   {
+    "f": "ccfe606cd256194f.bin",
+    "n": 1076280
+   },
+   {
+    "f": "345fd279ee943a52.bin",
+    "n": 1235274
+   },
+   {
+    "f": "0100aa50085a7920.bin",
+    "n": 1473940
+   },
+   {
+    "f": "857afa87cc2420ab.bin",
+    "n": 1267455
+   },
+   {
+    "f": "fc47a32e15cb5ea7.bin",
+    "n": 1438022
+   },
+   {
+    "f": "fa6f4870187a1c0e.bin",
+    "n": 1311009
+   },
+   {
+    "f": "61d584cf49246438.bin",
+    "n": 1504871
+   },
+   {
+    "f": "7e28b8e472a3a3a4.bin",
+    "n": 1090699
+   },
+   {
+    "f": "4956ab5897122dbb.bin",
+    "n": 1214597
+   },
+   {
+    "f": "f6e2679821e2aeed.bin",
+    "n": 882859
+   },
+   {
+    "f": "06723e8f4f416d59.bin",
+    "n": 1621860
+   },
+   {
+    "f": "198fd6892e363a69.bin",
+    "n": 6110464
    }
   ]
  }
