@@ -3,9 +3,9 @@
   "title": "The Lychgate Year",
   "note": "The whole game with its music.",
   "file": "Lychgate-Year.apk",
-  "size": 236160743,
-  "sha256": "c5622cbfbc5612beb336ac555ac60ed988e0770fc6a173ceb5815666ab2af45c",
-  "built": "27 December 2026, 06:55 UTC",
+  "size": 236189415,
+  "sha256": "716928577a2a726f7aba88d6a130e0678d0832d5eb58682533ff0b7bcc005407",
+  "built": "27 December 2026, 07:06 UTC",
   "parts": [
    {
     "f": "ec41f9e43e84cda8.bin",
@@ -632,8 +632,8 @@
     "n": 1291464
    },
    {
-    "f": "805d892adce7a418.bin",
-    "n": 34820522
+    "f": "e20be6f744d2bfcb.bin",
+    "n": 34849194
    }
   ]
  },
@@ -641,9 +641,9 @@
   "title": "Lychgate Combat",
   "note": "The combat demo.",
   "file": "Lychgate-Combat.apk",
-  "size": 33649353,
-  "sha256": "4f6fcc1c1ad28e1089bf94712d7e568d2c1058f0418360b5615eb6f79a61eca9",
-  "built": "27 December 2026, 05:53 UTC",
+  "size": 48347071,
+  "sha256": "c7bd667ae9ecfca9d43e841a9f4b845edb1eacc6559d72707467b025ec91df54",
+  "built": "27 December 2026, 07:05 UTC",
   "parts": [
    {
     "f": "3a5a10b67ecb28cc.bin",
@@ -670,12 +670,24 @@
     "n": 1449394
    },
    {
-    "f": "a94edc65d47d2458.bin",
-    "n": 1164442
+    "f": "fbd0c9553b616ce7.bin",
+    "n": 942905
+   },
+   {
+    "f": "e8e6b84001c42255.bin",
+    "n": 1164445
+   },
+   {
+    "f": "4a7384361b7e4121.bin",
+    "n": 1740084
    },
    {
     "f": "139fc50b0d6805fe.bin",
     "n": 1277151
+   },
+   {
+    "f": "022a260c1b5f1ba9.bin",
+    "n": 1442672
    },
    {
     "f": "15a011f8c204a2e9.bin",
@@ -686,32 +698,56 @@
     "n": 1076280
    },
    {
-    "f": "345fd279ee943a52.bin",
-    "n": 1235274
+    "f": "6028698383322b75.bin",
+    "n": 872125
    },
    {
-    "f": "0100aa50085a7920.bin",
-    "n": 1473940
+    "f": "7ce2c30e7a9514fb.bin",
+    "n": 1235277
    },
    {
-    "f": "1c6b9dee59b21d30.bin",
-    "n": 1421478
+    "f": "b84bc38d81e5f71e.bin",
+    "n": 1188145
    },
    {
-    "f": "b480c72980de1e90.bin",
-    "n": 1267453
+    "f": "c3ad5728ae5d0569.bin",
+    "n": 1473939
+   },
+   {
+    "f": "4e5f27a63005889c.bin",
+    "n": 763259
+   },
+   {
+    "f": "aeeaa72ca033ea26.bin",
+    "n": 1421479
+   },
+   {
+    "f": "76a4d12e3f55e65d.bin",
+    "n": 1211843
+   },
+   {
+    "f": "3af0088893994d3d.bin",
+    "n": 1267454
    },
    {
     "f": "fc47a32e15cb5ea7.bin",
     "n": 1438022
    },
    {
-    "f": "fa6f4870187a1c0e.bin",
-    "n": 1311009
+    "f": "a28c433c87b7ef49.bin",
+    "n": 1296725
+   },
+   {
+    "f": "e3b46c8cfed83b8b.bin",
+    "n": 1311012
    },
    {
     "f": "61d584cf49246438.bin",
     "n": 1504871
+   },
+   {
+    "f": "01dcc1a865162549.bin",
+    "n": 1456436
    },
    {
     "f": "7e28b8e472a3a3a4.bin",
@@ -730,8 +766,16 @@
     "n": 1621860
    },
    {
-    "f": "e430fac37d5cbd00.bin",
-    "n": 6242083
+    "f": "685617f9d85f9c91.bin",
+    "n": 1350374
+   },
+   {
+    "f": "0f890561b2692d46.bin",
+    "n": 1481307
+   },
+   {
+    "f": "815181bebccbf0c5.bin",
+    "n": 7193916
    }
   ]
  }
