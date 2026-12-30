@@ -3,9 +3,9 @@
   "title": "The Lychgate Year",
   "note": "The whole game with its music.",
   "file": "Lychgate-Year.apk",
-  "size": 237955078,
-  "sha256": "6492b39cf3d3db6e959c5904ed3b7a56c796dcb32c4dd1c9a6df0fbe2f64450e",
-  "built": "30 December 2026, 19:18 UTC",
+  "size": 237967366,
+  "sha256": "4eab4615e5a9bf3711d13edca949ffc45e9b5e2a66a4c00c086e7e31e6aef2d1",
+  "built": "30 December 2026, 21:07 UTC",
   "parts": [
    {
     "f": "ec41f9e43e84cda8.bin",
@@ -632,8 +632,8 @@
     "n": 1291464
    },
    {
-    "f": "79d1db52d2378974.bin",
-    "n": 36614857
+    "f": "df9d1454963470e6.bin",
+    "n": 36627145
    }
   ]
  },
@@ -641,9 +641,9 @@
   "title": "Lychgate Combat",
   "note": "The combat demo.",
   "file": "Lychgate-Combat.apk",
-  "size": 48408511,
-  "sha256": "c28089b12b71c5268093218d344e0d54c6c5eff2e9320d263ee8fef57001bc3c",
-  "built": "30 December 2026, 17:08 UTC",
+  "size": 48420799,
+  "sha256": "a678766b1847832b24cb740bb02649deb9708fdc5e2b0f773eb038246f74ebc9",
+  "built": "30 December 2026, 21:07 UTC",
   "parts": [
    {
     "f": "3a5a10b67ecb28cc.bin",
@@ -774,8 +774,8 @@
     "n": 1481307
    },
    {
-    "f": "efa82af8fc6d763a.bin",
-    "n": 7255356
+    "f": "6495aabdc2263d90.bin",
+    "n": 7267644
    }
   ]
  }
