@@ -3,9 +3,9 @@
   "title": "The Lychgate Year",
   "note": "The whole game with its music.",
   "file": "Lychgate-Year.apk",
-  "size": 241872146,
-  "sha256": "8876441e5de7026159f5d20a452adbfa74c153852d8925214ce10a5ff49ad76f",
-  "built": "31 December 2026, 06:06 UTC",
+  "size": 242826514,
+  "sha256": "fe84816a9749476441e01c764b8ce3ea1cd905b280486ca334d1505313b7a261",
+  "built": "31 December 2026, 06:09 UTC",
   "parts": [
    {
     "f": "ec41f9e43e84cda8.bin",
@@ -632,8 +632,8 @@
     "n": 1291464
    },
    {
-    "f": "ee0a9c180f200c2b.bin",
-    "n": 40531925
+    "f": "2cd4e1af2cf5806d.bin",
+    "n": 41486293
    }
   ]
  },
