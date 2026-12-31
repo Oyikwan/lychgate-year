@@ -3,9 +3,9 @@
   "title": "The Lychgate Year",
   "note": "The whole game with its music.",
   "file": "Lychgate-Year.apk",
-  "size": 249401670,
-  "sha256": "8d5c3bcb968fd9978167cf76a2b838881c28807f130da8a5bc1c07f1d60cd21d",
-  "built": "31 December 2026, 14:12 UTC",
+  "size": 251986319,
+  "sha256": "b108d9ebfa4a576e552959fb2203182e48be15ec2a5ce7f61fcfdfecbaec08d6",
+  "built": "31 December 2026, 16:14 UTC",
   "parts": [
    {
     "f": "a1ef8574168580a4.bin",
@@ -632,12 +632,12 @@
     "n": 1121264
    },
    {
-    "f": "29080d2108373ab0.bin",
+    "f": "4a0cb22b618a3737.bin",
     "n": 41943040
    },
    {
-    "f": "3ff7ac2fb32c311f.bin",
-    "n": 34087523
+    "f": "94204f6ea0dd840b.bin",
+    "n": 36672172
    }
   ]
  },
@@ -645,9 +645,9 @@
   "title": "Combat Test Universe",
   "note": "Every fight, to try out by itself. This was the combat demo.",
   "file": "Combat-Test-Universe.apk",
-  "size": 43014909,
-  "sha256": "bc09c6d2c704cc677cd9e9feb053dd04a83a5761e5cdcce575303cbe2718736d",
-  "built": "31 December 2026, 14:12 UTC",
+  "size": 43019005,
+  "sha256": "4090222995d1c2aed31c5ba4fb2e48e9d7c5418208db639836459cb54d9d6cef",
+  "built": "31 December 2026, 16:14 UTC",
   "parts": [
    {
     "f": "33aad0571d61f532.bin",
@@ -778,8 +778,8 @@
     "n": 1273159
    },
    {
-    "f": "5525e3e11320ebc7.bin",
-    "n": 7595849
+    "f": "88e17896f5445400.bin",
+    "n": 7599945
    }
   ]
  }
