@@ -3,9 +3,9 @@
   "title": "The Lychgate Year",
   "note": "The whole game with its music.",
   "file": "Lychgate-Year.apk",
-  "size": 232382225,
-  "sha256": "6208ccd5284e5c14e98643419ea3c03f71ac199d5f2b94278cc7004731756a04",
-  "built": "31 December 2026, 10:34 UTC",
+  "size": 242737271,
+  "sha256": "a1d213be838d1265c40ca450961a0671d2684401c87ef04901be0be5b0cbbfbb",
+  "built": "31 December 2026, 12:34 UTC",
   "parts": [
    {
     "f": "a1ef8574168580a4.bin",
@@ -632,12 +632,12 @@
     "n": 1121264
    },
    {
-    "f": "65eff0e12ac4b4f3.bin",
+    "f": "7258706b97f6f6e6.bin",
     "n": 41943040
    },
    {
-    "f": "715946cde6469860.bin",
-    "n": 17068078
+    "f": "f2f2cda1993ec2bf.bin",
+    "n": 27423124
    }
   ]
  },
@@ -645,141 +645,141 @@
   "title": "Combat Test Universe",
   "note": "Every fight, to try out by itself. This was the combat demo.",
   "file": "Combat-Test-Universe.apk",
-  "size": 48728277,
-  "sha256": "f4d29549ab801da55b4778b9ed9e8515f284aaa9cdffd12e99dc9809facc7644",
-  "built": "31 December 2026, 10:34 UTC",
+  "size": 42809557,
+  "sha256": "08b52b9c58c25715e5052dfa647a7e72b557d07d13e5537dc9d90ac61d52f13d",
+  "built": "31 December 2026, 12:34 UTC",
   "parts": [
    {
-    "f": "3a5a10b67ecb28cc.bin",
-    "n": 1220635
+    "f": "33aad0571d61f532.bin",
+    "n": 1049080
    },
    {
-    "f": "03abed81dd67c13a.bin",
-    "n": 1351499
+    "f": "5dc9f1864accbb51.bin",
+    "n": 1161637
    },
    {
-    "f": "f33c3d00d99ec478.bin",
-    "n": 1151359
+    "f": "1d35f296016da46c.bin",
+    "n": 987246
    },
    {
-    "f": "9806e3fb22d72aac.bin",
-    "n": 1618333
+    "f": "cf39303568812c16.bin",
+    "n": 1389670
    },
    {
-    "f": "2ea2fde1a89c2190.bin",
-    "n": 1101979
+    "f": "6dc62dc2c6c8bf2a.bin",
+    "n": 949570
    },
    {
-    "f": "55c8bce96e25e0a8.bin",
-    "n": 1449394
+    "f": "6583a785ec085804.bin",
+    "n": 1245382
    },
    {
-    "f": "fbd0c9553b616ce7.bin",
-    "n": 942905
+    "f": "e21bbcf6ada3107d.bin",
+    "n": 815872
    },
    {
-    "f": "e8e6b84001c42255.bin",
-    "n": 1164445
+    "f": "c2e533f8f36cfc6f.bin",
+    "n": 1001229
    },
    {
-    "f": "4a7384361b7e4121.bin",
-    "n": 1740084
+    "f": "61e192b3d1e6ab40.bin",
+    "n": 1493783
    },
    {
-    "f": "139fc50b0d6805fe.bin",
-    "n": 1277151
+    "f": "98f1cf5ad682713d.bin",
+    "n": 1102104
    },
    {
-    "f": "022a260c1b5f1ba9.bin",
-    "n": 1442672
+    "f": "f90893e5c9a374db.bin",
+    "n": 1241502
    },
    {
-    "f": "15a011f8c204a2e9.bin",
-    "n": 1534136
+    "f": "55f2377266b64e26.bin",
+    "n": 1314319
    },
    {
-    "f": "ccfe606cd256194f.bin",
-    "n": 1076280
+    "f": "153bad39bfa99f11.bin",
+    "n": 925420
    },
    {
-    "f": "6028698383322b75.bin",
-    "n": 872125
+    "f": "0124480e57429b59.bin",
+    "n": 751039
    },
    {
-    "f": "7ce2c30e7a9514fb.bin",
-    "n": 1235277
+    "f": "1644db94b2316ef1.bin",
+    "n": 1058616
    },
    {
-    "f": "b84bc38d81e5f71e.bin",
-    "n": 1188145
+    "f": "85570d6c56aca78d.bin",
+    "n": 1039085
    },
    {
-    "f": "c3ad5728ae5d0569.bin",
-    "n": 1473939
+    "f": "a1adfa75c5c3e60b.bin",
+    "n": 1261722
    },
    {
-    "f": "4e5f27a63005889c.bin",
-    "n": 763259
+    "f": "8c6dbb3c6910d8f7.bin",
+    "n": 658052
    },
    {
-    "f": "aeeaa72ca033ea26.bin",
-    "n": 1421479
+    "f": "e4ddd4a18aec1130.bin",
+    "n": 1225251
    },
    {
-    "f": "76a4d12e3f55e65d.bin",
-    "n": 1211843
+    "f": "38c0ac627787e074.bin",
+    "n": 1042575
    },
    {
-    "f": "3af0088893994d3d.bin",
-    "n": 1267454
+    "f": "4f1443f3d88a3f5a.bin",
+    "n": 1088772
    },
    {
-    "f": "fc47a32e15cb5ea7.bin",
-    "n": 1438022
+    "f": "bec8bec37e047654.bin",
+    "n": 1235111
    },
    {
-    "f": "a28c433c87b7ef49.bin",
-    "n": 1296725
+    "f": "6563af7ca0d885c4.bin",
+    "n": 1117801
    },
    {
-    "f": "e3b46c8cfed83b8b.bin",
-    "n": 1311012
+    "f": "7886ceb644307843.bin",
+    "n": 1131011
    },
    {
-    "f": "61d584cf49246438.bin",
-    "n": 1504871
+    "f": "b6ccb171d6265fb0.bin",
+    "n": 1293124
    },
    {
-    "f": "01dcc1a865162549.bin",
-    "n": 1456436
+    "f": "3028195077e46462.bin",
+    "n": 1253310
    },
    {
-    "f": "7e28b8e472a3a3a4.bin",
-    "n": 1090699
+    "f": "30775e6aee04d6c7.bin",
+    "n": 942695
    },
    {
-    "f": "4956ab5897122dbb.bin",
-    "n": 1214597
+    "f": "a9aaac2701400796.bin",
+    "n": 1054520
    },
    {
-    "f": "f6e2679821e2aeed.bin",
-    "n": 882859
+    "f": "b17bb8bafa11a803.bin",
+    "n": 759077
    },
    {
-    "f": "06723e8f4f416d59.bin",
-    "n": 1621860
+    "f": "d9c7868920013880.bin",
+    "n": 1393352
    },
    {
-    "f": "685617f9d85f9c91.bin",
-    "n": 1350374
+    "f": "75f6b0229fd2d994.bin",
+    "n": 1163974
    },
    {
-    "f": "0f890561b2692d46.bin",
-    "n": 1481307
+    "f": "9d6140fcba56fba8.bin",
+    "n": 1273159
    },
    {
-    "f": "d3cd4cd5c5687401.bin",
-    "n": 7575122
+    "f": "bb66dfd48d301daa.bin",
+    "n": 7390497
    }
   ]
  }
