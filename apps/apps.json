@@ -3,9 +3,9 @@
   "title": "The Lychgate Year",
   "note": "The whole game with its music.",
   "file": "Lychgate-Year.apk",
-  "size": 261327663,
-  "sha256": "b1822cfe00b1ecf04a5179fed6d4f7db144e63a40565c1e593742856d2a1cfd7",
-  "built": "01 January 2027, 01:36 UTC",
+  "size": 262794103,
+  "sha256": "3604c71b18aa62a502e89ee41296cf155e4ad46b0879f0d2a3cf9f670b1d1332",
+  "built": "01 January 2027, 03:55 UTC",
   "parts": [
    {
     "f": "a1ef8574168580a4.bin",
@@ -636,28 +636,28 @@
     "n": 1218702
    },
    {
-    "f": "54bf88199ca39729.bin",
+    "f": "45a77d1ad88991ca.bin",
     "n": 379421
    },
    {
-    "f": "cf199a2068939889.bin",
+    "f": "68f2093a65f61624.bin",
     "n": 1060704
    },
    {
-    "f": "7ac81e95cee3dc11.bin",
+    "f": "9f1b8dacba30e995.bin",
     "n": 2306612
    },
    {
-    "f": "9cae96b9372562dd.bin",
+    "f": "dd50b145563d1e65.bin",
     "n": 117474
    },
    {
-    "f": "083219bd7b5fadc5.bin",
+    "f": "aaf3e84d76339f45.bin",
     "n": 3048542
    },
    {
-    "f": "03ab16efa3cf2981.bin",
-    "n": 5993250
+    "f": "7d8457fae1913b04.bin",
+    "n": 6815154
    },
    {
     "f": "3db6b4c8589e94b9.bin",
@@ -716,12 +716,12 @@
     "n": 3053938
    },
    {
-    "f": "1926fefc2a448af4.bin",
-    "n": 1165204
+    "f": "867ab3936a2554d1.bin",
+    "n": 1350206
    },
    {
-    "f": "29f415a1fd5928f2.bin",
-    "n": 1715700
+    "f": "11f35bea0dbc028c.bin",
+    "n": 1715698
    },
    {
     "f": "3e28a14e9fbd4233.bin",
@@ -772,8 +772,12 @@
     "n": 1248096
    },
    {
-    "f": "3c26a8bfe9ecd9dc.bin",
-    "n": 2135798
+    "f": "59973eac677d7013.bin",
+    "n": 1248764
+   },
+   {
+    "f": "7b8291db7e83bf56.bin",
+    "n": 1315838
    },
    {
     "f": "7ebab83da8c2acf1.bin",
@@ -836,8 +840,8 @@
     "n": 6634762
    },
    {
-    "f": "780ba406b8799fec.bin",
-    "n": 10759043
+    "f": "4230b26e0cd7a12f.bin",
+    "n": 10789775
    }
   ]
  },
@@ -845,9 +849,9 @@
   "title": "Combat Test Universe",
   "note": "Every fight, to try out by itself. This was the combat demo.",
   "file": "Combat-Test-Universe.apk",
-  "size": 45109998,
-  "sha256": "5e5ec7c212e9101cc34c77a5d2da1b2d202e4571e5613d48066f03deb42f44d9",
-  "built": "01 January 2027, 01:36 UTC",
+  "size": 45138670,
+  "sha256": "8a332cd78175b83eb4c90a7cc97deb5cc84d8ca8a0e7abf65aeedb1607eb6053",
+  "built": "01 January 2027, 03:55 UTC",
   "parts": [
    {
     "f": "33aad0571d61f532.bin",
@@ -990,8 +994,8 @@
     "n": 6104814
    },
    {
-    "f": "7440e4bb5915005e.bin",
-    "n": 2222810
+    "f": "3c88640ff40c3009.bin",
+    "n": 2251482
    }
   ]
  }
