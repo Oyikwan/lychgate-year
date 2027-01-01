@@ -3,9 +3,9 @@
   "title": "The Lychgate Year",
   "note": "The whole game with its music.",
   "file": "Lychgate-Year.apk",
-  "size": 260311712,
-  "sha256": "cf327dbe97254b75fd323c4d2059c4a9db16587c6d686fb4fe6de1b21a4d517c",
-  "built": "31 December 2026, 23:57 UTC",
+  "size": 261327663,
+  "sha256": "b1822cfe00b1ecf04a5179fed6d4f7db144e63a40565c1e593742856d2a1cfd7",
+  "built": "01 January 2027, 01:36 UTC",
   "parts": [
    {
     "f": "a1ef8574168580a4.bin",
@@ -636,28 +636,28 @@
     "n": 1218702
    },
    {
-    "f": "c5bf7c3f985e282e.bin",
+    "f": "54bf88199ca39729.bin",
     "n": 379421
    },
    {
-    "f": "53f3c662de8cb62b.bin",
+    "f": "cf199a2068939889.bin",
     "n": 1060704
    },
    {
-    "f": "4efdab9010f20d8b.bin",
+    "f": "7ac81e95cee3dc11.bin",
     "n": 2306612
    },
    {
-    "f": "6236515c3eefac89.bin",
+    "f": "9cae96b9372562dd.bin",
     "n": 117474
    },
    {
-    "f": "563bba81f5ea42e8.bin",
+    "f": "083219bd7b5fadc5.bin",
     "n": 3048542
    },
    {
-    "f": "ae7a9cb05a0b5884.bin",
-    "n": 5210694
+    "f": "03ab16efa3cf2981.bin",
+    "n": 5993250
    },
    {
     "f": "3db6b4c8589e94b9.bin",
@@ -740,8 +740,8 @@
     "n": 697432
    },
    {
-    "f": "91b71ec88016e11e.bin",
-    "n": 4677100
+    "f": "cab640c32626f335.bin",
+    "n": 4909252
    },
    {
     "f": "5942a486e75b2c1b.bin",
@@ -836,8 +836,8 @@
     "n": 6634762
    },
    {
-    "f": "eeb0d4bd4800096c.bin",
-    "n": 10757800
+    "f": "780ba406b8799fec.bin",
+    "n": 10759043
    }
   ]
  },
@@ -845,9 +845,9 @@
   "title": "Combat Test Universe",
   "note": "Every fight, to try out by itself. This was the combat demo.",
   "file": "Combat-Test-Universe.apk",
-  "size": 45105902,
-  "sha256": "671c811e6c61c32441118c9c03973a977488c48de6fe3c31fc7baeea98df85c6",
-  "built": "31 December 2026, 23:52 UTC",
+  "size": 45109998,
+  "sha256": "5e5ec7c212e9101cc34c77a5d2da1b2d202e4571e5613d48066f03deb42f44d9",
+  "built": "01 January 2027, 01:36 UTC",
   "parts": [
    {
     "f": "33aad0571d61f532.bin",
@@ -990,8 +990,8 @@
     "n": 6104814
    },
    {
-    "f": "a1d0733b3f63591c.bin",
-    "n": 2218714
+    "f": "7440e4bb5915005e.bin",
+    "n": 2222810
    }
   ]
  }
