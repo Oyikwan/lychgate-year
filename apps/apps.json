@@ -1003,13 +1003,13 @@
   "title": "The First Face",
   "note": "The moment X opens his eyes, for everybody it could be.",
   "file": "The-First-Face.apk",
-  "size": 16914264,
-  "sha256": "a0f9ad20dfd345389bc4fde7b912442c90fc964f431afc6780b4465f0d385acb",
-  "built": "01 January 2027, 14:16 UTC",
+  "size": 23733235,
+  "sha256": "2ae57d816d9645fc92f9ab8fe33619f543250613bc1d982922a19493f4a8f235",
+  "built": "01 January 2027, 19:17 UTC",
   "parts": [
    {
-    "f": "The-First-Face-a0f9ad20dfd34538.apk",
-    "n": 16914264
+    "f": "The-First-Face.apk",
+    "n": 23733235
    }
   ]
  }
